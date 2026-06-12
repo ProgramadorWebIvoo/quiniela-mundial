@@ -6,7 +6,7 @@
 import React, { useState, useEffect } from 'react';
 import { Trophy, Award, Bell, LogOut, Settings, User, Sliders, Calendar } from 'lucide-react';
 import { User as UserType, RealtimeNotification } from '../types';
-export const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:8000/api';
+export const API_URL = import.meta.env.VITE_API_URL || 'https://apiquiniela.creditivoo.com/api';
 
 interface NavbarProps {
   currentUser: UserType;
