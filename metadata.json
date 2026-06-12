@@ -1,0 +1,6 @@
+{
+  "name": "Quiniela Mundial",
+  "description": "Plataforma de quiniela futbolística para el Mundial, con predicciones, tabla de clasificación en tiempo real con sistema de puntuación, lógica de bloqueo automático y panel de administración.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
