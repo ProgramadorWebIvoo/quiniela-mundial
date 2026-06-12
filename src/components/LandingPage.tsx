@@ -316,7 +316,7 @@ export default function LandingPage({ topUsers, onStart, onGoToLogin, onGoToRegi
           </div>
 
           <p className="font-sans text-right text-slate-400">
-            &copy; {new Date().getFullYear()} Quiniela Mundial Ivoo S.A. Todos los derechos reservados.
+            &copy; {new Date().getFullYear()} Quiniela Mundial Ivoo. Todos los derechos reservados.
           </p>
         </div>
       </footer>
